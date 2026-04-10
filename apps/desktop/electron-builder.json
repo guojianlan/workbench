@@ -1,0 +1,8 @@
+{
+  "appId": "com.aiworkbench.desktop",
+  "productName": "AI Workbench",
+  "directories": {
+    "output": "dist"
+  },
+  "files": ["src/**/*", "package.json"]
+}

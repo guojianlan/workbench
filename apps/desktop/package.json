@@ -1,0 +1,26 @@
+{
+  "name": "@workbench/desktop",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "tsc -p tsconfig.json --noEmit",
+    "dev": "echo \"desktop app dev command to be wired in next phase\"",
+    "lint": "echo \"desktop lint to be wired in next phase\"",
+    "typecheck": "tsc -p tsconfig.json --noEmit"
+  },
+  "dependencies": {
+    "@workbench/orchestrator": "workspace:*",
+    "@workbench/shared": "workspace:*",
+    "@workbench/ui": "workspace:*",
+    "electron": "^35.0.0",
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0"
+  },
+  "devDependencies": {
+    "@types/node": "^24.0.0",
+    "@types/react": "^19.0.0",
+    "@types/react-dom": "^19.0.0",
+    "typescript": "^5.8.0"
+  }
+}

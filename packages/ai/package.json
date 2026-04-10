@@ -1,0 +1,20 @@
+{
+  "name": "@workbench/ai",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "tsc -p tsconfig.json --noEmit",
+    "dev": "echo \"ai package has no standalone dev command\"",
+    "lint": "echo \"ai lint to be wired in next phase\"",
+    "typecheck": "tsc -p tsconfig.json --noEmit"
+  },
+  "dependencies": {
+    "@workbench/domain": "workspace:*",
+    "@workbench/shared": "workspace:*",
+    "ai": "^4.1.0"
+  },
+  "devDependencies": {
+    "typescript": "^5.8.0"
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "compilerOptions": {
+    "target": "ES2022",
+    "module": "ESNext",
+    "moduleResolution": "Bundler",
+    "lib": ["ES2022", "DOM"],
+    "jsx": "react-jsx",
+    "strict": true,
+    "skipLibCheck": true,
+    "esModuleInterop": true,
+    "forceConsistentCasingInFileNames": true,
+    "resolveJsonModule": true,
+    "allowSyntheticDefaultImports": true,
+    "baseUrl": ".",
+    "paths": {
+      "@workbench/shared": ["packages/shared/src/index.ts"],
+      "@workbench/shared/*": ["packages/shared/src/*"],
+      "@workbench/ui": ["packages/ui/src/index.ts"],
+      "@workbench/ui/*": ["packages/ui/src/*"],
+      "@workbench/db": ["packages/db/src/index.ts"],
+      "@workbench/db/*": ["packages/db/src/*"],
+      "@workbench/domain": ["packages/domain/src/index.ts"],
+      "@workbench/domain/*": ["packages/domain/src/*"],
+      "@workbench/orchestrator": ["packages/orchestrator/src/index.ts"],
+      "@workbench/orchestrator/*": ["packages/orchestrator/src/*"],
+      "@workbench/ai": ["packages/ai/src/index.ts"],
+      "@workbench/ai/*": ["packages/ai/src/*"],
+      "@workbench/retrieval": ["packages/retrieval/src/index.ts"],
+      "@workbench/retrieval/*": ["packages/retrieval/src/*"]
+    }
+  }
+}

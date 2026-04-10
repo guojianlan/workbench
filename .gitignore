@@ -1,0 +1,15 @@
+node_modules
+.DS_Store
+dist
+.turbo
+.env
+coverage
+
+var/*
+!var/.gitkeep
+!var/data/
+!var/data/.gitkeep
+!var/logs/
+!var/logs/.gitkeep
+!var/cache/
+!var/cache/.gitkeep

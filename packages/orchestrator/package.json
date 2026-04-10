@@ -1,0 +1,22 @@
+{
+  "name": "@workbench/orchestrator",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "tsc -p tsconfig.json --noEmit",
+    "dev": "echo \"orchestrator package has no standalone dev command\"",
+    "lint": "echo \"orchestrator lint to be wired in next phase\"",
+    "typecheck": "tsc -p tsconfig.json --noEmit"
+  },
+  "dependencies": {
+    "@workbench/ai": "workspace:*",
+    "@workbench/db": "workspace:*",
+    "@workbench/domain": "workspace:*",
+    "@workbench/retrieval": "workspace:*",
+    "@workbench/shared": "workspace:*"
+  },
+  "devDependencies": {
+    "typescript": "^5.8.0"
+  }
+}
